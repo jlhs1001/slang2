@@ -2,6 +2,10 @@
 
 #ifndef SLANG_COLOR_H
 
+static inline std::string padding(unsigned int count) {
+    return std::string(count, ' ');
+}
+
 namespace Color {
     // TODO: Add more colors.
     std::string fg_black(std::string input) {
