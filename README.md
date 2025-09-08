@@ -1,0 +1,3 @@
+# Slang
+
+The slang language.
